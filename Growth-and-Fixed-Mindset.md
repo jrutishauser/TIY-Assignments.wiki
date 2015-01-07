@@ -19,5 +19,5 @@
 * Sometimes I give up and accept that I cant learn stuff, I should work harder and realize this is simply not true
 * I constantly wonder if I have the right traits to learn something.  I should not.
 
-##outline
+#outline
 
