@@ -21,32 +21,32 @@
 
 # OUTLINE
 
-### Introduction
+### I. Introduction
 
 * introduce the concept of two different mindsets
 * briefly introduce growth mindset
 * briefly introduce fixed mindset
 * briefly introduce how some traits of each are relative to me
 
-### Detail Growth Mindset with examples
+### II. Detail Growth Mindset with examples
 
 * see their traits as something that can be developed
 * realize everyone with great accomplishments worked hard and was dedicated to get there
 * understand they learn more from making mistakes
 
-### Detail Fixed mindset with examples
+### III. Detail Fixed mindset with examples
 
 * believe traits are just givens and cannot be changed
 * worry about how adequate their traits are and have something to prove
 * accept they cant learn anymore so don't
 
-### Paragraph about how this relates to me with examples
+### IV. Paragraph about how this relates to me with examples
 
 * I make plenty of mistakes because I know they are the best way to learn
 * Sometimes I give up and accept that I cant learn stuff, I should work harder and realize this is simply not true
 * I constantly wonder if I have the right traits to learn something.  I should not.
 
-### Conclusion
+### V. Conclusion
 
 * compare the two mindsets
 * discuss how some of these pieces may hold me back
